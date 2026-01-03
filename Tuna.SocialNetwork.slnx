@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/aspire/">
+    <Project Path="aspire/SocialNetwork.AppHost/SocialNetwork.AppHost.csproj" Id="4b135059-48db-464c-bfa4-b067c6be902f" />
+    <Project Path="aspire/SocialNetwork.ServiceDefaults/SocialNetwork.ServiceDefaults.csproj" Id="96574cf0-50d9-4be5-b8e0-65fa43694eea" />
+  </Folder>
+  <Folder Name="/client/" />
+  <Folder Name="/gw/" />
+  <Folder Name="/libs/" />
+  <Folder Name="/services/">
+    <Project Path="services/FileService/FileService.csproj" />
+    <Project Path="services/GroupService/GroupService.csproj" />
+    <Project Path="services/MessageService/MessageService.csproj" />
+    <Project Path="services/NotificationService/NotificationService.csproj" />
+    <Project Path="services/PostService/PostService.csproj" />
+    <Project Path="services/SearchService/SearchService.csproj" />
+    <Project Path="services/UserService/UserService.csproj" />
+  </Folder>
+</Solution>
